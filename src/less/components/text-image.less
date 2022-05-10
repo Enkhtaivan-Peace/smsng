@@ -1,0 +1,47 @@
+@import '../common/_global';
+
+// 1440 over (unit px)
+.text-image {
+  &.round-box {
+    border-radius: 20px;
+  }
+
+  &.border-box {
+    border: 1px solid #ccc;
+  }
+
+  &.round-box,
+  &.border-box {
+    padding: 24px;
+  }
+}
+
+// 768 ~ 1440 (unit vw)
+// @media only screen and (min-width:768px) and (max-width:1440px){  }
+@media @media-query--desktop {
+  .text-image {
+    &.round-box {
+      .vw-convert-desktop(border-radius, 20px);
+    }
+
+    &.round-box,
+    &.border-box {
+      .vw-convert-desktop(padding, 24px);
+    }
+  }
+}
+
+// ~ 767 (unit vw)
+// @media only screen and (max-width:767px){  }
+@media @media-query--mobile {
+  .text-image {
+    &.round-box {
+      .vw-convert-mobile(border-radius, 20px);
+    }
+
+    &.round-box,
+    &.border-box {
+      .vw-convert-mobile(padding, 24px);
+    }
+  }
+}

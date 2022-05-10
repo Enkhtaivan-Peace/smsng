@@ -1,0 +1,252 @@
+// variable, mixin
+@import '_global';
+@import url('normalize.css');
+// All Country
+@import '_font';
+// Style Reset
+@import '_reset';
+// Country excluding html language 'en', Font setting
+@import '_font-other';
+
+.bg-black {
+  background: #000;
+
+  * {
+    color: #fff;
+  }
+}
+
+.bg-white {
+  background: #fff;
+
+  * {
+    color: #000;
+  }
+}
+
+.icon {
+  display: inline-block;
+  vertical-align: top;
+  pointer-events: none;
+}
+
+.information {
+  &__title {
+    display: block;
+    padding-bottom: 14px;
+    font-weight: 700;
+    font-size: 16px;
+    border-bottom: 1px solid #eaeaea;
+
+    .icon {
+      width: 20px;
+      height: 20px;
+      margin-right: 10px;
+    }
+  }
+
+  &__list {
+    padding-top: 8px;
+  }
+
+  &__item {
+    position: relative;
+    margin-top: 8px;
+    padding-left: 6px;
+    font-size: 14px;
+    color: #757575;
+
+    &:before {
+      content: '';
+      position: absolute;
+      top: 8px;
+      left: 0;
+      display: inline-block;
+      width: 2px;
+      height: 2px;
+      background: #aaa;
+    }
+  }
+}
+
+.page-top {
+  padding: 80px 0 60px;
+  text-align: center;
+
+  &__icon {
+    margin: 0 0 12px;
+
+    .icon {
+      width: 48px;
+      height: 48px;
+      fill: #0381fe;
+    }
+  }
+
+  &__title {
+    color: #000;
+    font-size: 44px;
+    line-height: 1.2;
+  }
+
+  &__description {
+    margin-top: 12px;
+    font-size: 18px;
+  }
+
+  &__link {
+    margin-top: 24px;
+    font-size: 0;
+
+    .cta ~ .cta {
+      margin-left: 16px;
+      padding-left: 16px;
+
+      &:before {
+        content: '';
+        position: absolute;
+        left: 0;
+        top: 50%;
+        display: block;
+        height: 16px;
+        border-left: 1px solid #eaeaea;
+        transform: translateY(-50%);
+      }
+    }
+  }
+}
+
+@media @media-query--desktop {
+  .information {
+    &__title {
+      .vw-convert-desktop(padding-bottom, 14px);
+      .vw-convert-desktop(font-size, 16px);
+
+      .icon {
+        .vw-convert-desktop(width, 20px);
+        .vw-convert-desktop(height, 20px);
+        .vw-convert-desktop(margin-right, 10px);
+      }
+    }
+    &__list {
+      .vw-convert-desktop(padding-top, 8px);
+    }
+    &__item {
+      .vw-convert-desktop(margin-top, 8px);
+      .vw-convert-desktop(padding-left, 6px);
+      .vw-convert-desktop(font-size, 14px);
+
+      &:before {
+        .vw-convert-desktop(top, 8px);
+        .vw-convert-desktop(width, 2px);
+        .vw-convert-desktop(height, 2px);
+      }
+    }
+  }
+
+  .page-top {
+    .vw-convert-desktop(padding, 80px 0 60px);
+
+    &__icon {
+      .vw-convert-desktop(margin, -10px 0 12px);
+
+      .icon {
+        .vw-convert-desktop(width, 48px);
+        .vw-convert-desktop(height, 48px);
+      }
+    }
+
+    &__title {
+      .vw-convert-desktop(font-size, 44px);
+    }
+
+    &__description {
+      .vw-convert-desktop(margin-top, 12px);
+      .vw-convert-desktop(font-size, 18px);
+    }
+
+    &__link {
+      .vw-convert-desktop(margin-top, 24px);
+
+      .cta ~ .cta {
+        .vw-convert-desktop(margin-left, 16px);
+        .vw-convert-desktop(padding-left, 16px);
+
+        &:before {
+          .vw-convert-desktop(height, 16px);
+        }
+      }
+    }
+  }
+}
+
+@media @media-query--mobile {
+  .information {
+    &__title {
+      .vw-convert-mobile(padding-bottom, 14px);
+      .vw-convert-mobile(font-size, 16px);
+
+      .icon {
+        .vw-convert-mobile(width, 20px);
+        .vw-convert-mobile(height, 20px);
+        .vw-convert-mobile(margin-right, 10px);
+      }
+    }
+    &__list {
+      .vw-convert-mobile(padding-top, 8px);
+    }
+    &__item {
+      .vw-convert-mobile(margin-top, 8px);
+      .vw-convert-mobile(padding-left, 6px);
+      .vw-convert-mobile(font-size, 14px);
+
+      &:before {
+        .vw-convert-mobile(top, 8px);
+        .vw-convert-mobile(width, 2px);
+        .vw-convert-mobile(height, 2px);
+      }
+    }
+  }
+
+  .page-top {
+    .vw-convert-mobile(padding, 40px 0 32px);
+
+    &__icon {
+      .vw-convert-mobile(margin, -10px 0 12px);
+
+      .icon {
+        .vw-convert-mobile(width, 48px);
+        .vw-convert-mobile(height, 48px);
+      }
+    }
+
+    &__title {
+      .vw-convert-mobile(font-size, 26px);
+    }
+
+    &__description {
+      .vw-convert-mobile(margin-top, 8px);
+      .vw-convert-mobile(font-size, 16px);
+    }
+
+    &__link {
+      .vw-convert-mobile(margin-top, 16px);
+
+      .cta {
+        .vw-convert-mobile(font-size, 14px);
+
+        & ~ .cta {
+          .vw-convert-mobile(margin-left, 8px);
+          .vw-convert-mobile(padding-left, 8px);
+
+          &:before {
+            .vw-convert-mobile(height, 16px);
+          }
+        }
+      }
+    }
+  }
+}
+
+// Definition to layout style
+@import 'layout';

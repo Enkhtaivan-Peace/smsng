@@ -1,0 +1,149 @@
+<!doctype html>
+<!-- If lang starts with ar, he, ur, el, add attribute dir="rtl" -->
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/png" sizes="16x16" href="../images/favicon_16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../images/favicon_32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="../images/favicon_48.png">
+<title>Samsung Privacy</title>
+<!-- css link -->
+<link rel="stylesheet" href="../css/common.css">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<!-- (dev) if select High Contrast Mode: add class .high-contrast-mode -->
+<body class="high-contrast-mode">
+<header class="header">
+  <!-- (js) 1depth 메뉴 hover, focus 인 경우 .is-open 클래스 추가 -->
+  <nav class="gnb">
+    <div class="gnb__dimmed"><!-- gnb dimmed area --></div>
+    <div class="gnb__inner">
+      <a class="gnb__logo" href="#">
+        <svg class="icon" focusable="false" aria-label="Samsung Privacy">
+          <use href="../images/sprite-svg.svg#logo"></use>
+        </svg>
+      </a>
+
+      <div class="gnb__mobile-menu">
+        <a class="gnb__mobile-menu-btn" href="#">
+          <svg class="icon" focusable="false" aria-label="전체메뉴 열기">
+            <use href="../images/sprite-svg.svg#hamburger"></use>
+          </svg>
+        </a>
+      </div>
+
+      <div class="gnb-menu">
+        <div class="gnb-1depth-wrap">
+          <ul class="gnb-1depth">
+            <li class="gnb-1depth__menu"><a href="#">삼성 프라이버시 소개</a></li>
+            <!-- (js) hover, focus 인 경우 .is-open 클래스 추가 -->
+            <li class="gnb-1depth__menu"><a href="#">프라이버시 정책</a>
+              <div class="gnb-2depth-wrap">
+                <ul class="gnb-2depth">
+                  <li class="gnb-2depth__menu"><a href="#">개인정보 보호 원칙</a>
+                    <div class="gnb-2depth__feature">
+                      <img src="https://via.placeholder.com/230x150" alt="">
+                    </div>
+                  </li>
+                  <li class="gnb-2depth__menu"><a href="#">개인정보 처리 절차</a>
+                    <div class="gnb-2depth__feature">
+                      <img src="https://via.placeholder.com/230x150" alt="">
+                    </div>
+                  </li>
+                  <li class="gnb-2depth__menu"><a href="#">삼성의 개인정보 처리방침</a>
+                    <div class="gnb-2depth__feature">
+                      <img src="https://via.placeholder.com/230x150" alt="">
+                    </div>
+                  </li>
+                </ul>
+              </div>
+            </li>
+            <li class="gnb-1depth__menu"><a href="#">내 정보 관리</a>
+              <div class="gnb-2depth-wrap">
+                <ul class="gnb-2depth">
+                  <li class="gnb-2depth__menu"><a href="#">내 정보 관리하기</a>
+                    <div class="gnb-2depth__feature">
+                      <img src="https://via.placeholder.com/230x150" alt="">
+                    </div>
+                  </li>
+                  <li class="gnb-2depth__menu"><a href="#">국가별 정보 관리</a>
+                    <div class="gnb-2depth__feature">
+                      <img src="https://via.placeholder.com/230x150" alt="">
+                    </div>
+                  </li>
+                  <li class="gnb-2depth__menu"><a href="#">개인정보 보호 리포트</a>
+                    <div class="gnb-2depth__feature">
+                      <img src="https://via.placeholder.com/230x150" alt="">
+                    </div>
+                  </li>
+                </ul>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="gnb-utility">
+        <!-- (dev) before Login -->
+        <div class="before-login" style="display: none">
+          <a class="before-login__link" href="#">
+            <svg class="icon" focusable="false" aria-label="Login">
+              <use href="../images/sprite-svg.svg#my"></use>
+            </svg>
+          </a>
+        </div>
+        <!-- (dev) after Login -->
+        <div class="after-login my-info" style="display: no ne">
+          <button class="my-info__btn" aria-label="로그인 사용자 이름">
+            <img src="../images/img-profile.png" alt="">
+          </button>
+          <div class="my-info__link-list" style="display: none">
+            <strong class="my-info__user-info">
+              <span>안녕하세요! 송oo 님</span>
+              <span>오늘도 안전하게 지켜 드릴게요!</span>
+            </strong>
+            <a class="my-info__link-account" href="#">test123@samsung.com</a>
+            <button class="my-info__btn-logout">로그아웃</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<iframe src="https://account.samsung.com/" frameborder="0" title="Sign In"></iframe>
+
+<footer class="footer">
+  <div class="footer__inner">
+    <a class="footer__logo" href="#">
+      <svg class="icon" focusable="false" aria-label="Samsung Privacy">
+        <use href="../images/sprite-svg.svg#logo"></use>
+      </svg>
+    </a>
+    <div class="footer__info">
+      <div class="footer__link-wrap">
+
+        <a class="footer__link" href="#">개인정보 처리방침</a>
+        <button class="footer__link" type="button">KOREA / 한국어
+          <svg class="icon" focusable="false">
+            <use href="../images/sprite-svg.svg#next-bold"></use>
+          </svg>
+        </button>
+      </div>
+      <p class="footer__copyright">Copyright © Samsung Electronics Co, Ltd. All Rights Reserved</p>
+    </div>
+  </div>
+  <!-- [js] 스크롤 업 시 scroll 클래스 추가  -->
+  <button class="btn-top" type="button">
+    <svg class="icon" focusable="false" aria-label="페이지 상단으로 이동">
+      <use href="../images/sprite-svg.svg#up-highest-bold"></use>
+    </svg>
+  </button>
+</footer>
+
+<!-- js -->
+<script src="../js/commonJs.min.js"></script>
+
+</body>
+</html>

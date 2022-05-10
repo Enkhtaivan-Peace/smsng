@@ -1,0 +1,193 @@
+<!doctype html>
+<!-- If lang starts with ar, he, ur, el, add attribute dir="rtl" -->
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/png" sizes="16x16" href="../images/favicon_16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../images/favicon_32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="../images/favicon_48.png">
+<title>Publishing Guide | Samsung Privacy</title>
+<!-- css link -->
+<link rel="stylesheet" href="./css/common.css">
+<link rel="stylesheet" href="./css/style.css">
+<!-- guide css link -->
+<link rel="stylesheet" href="./guide/guide.css">
+</head>
+
+<body>
+<section class="guide">
+  <header class="guide-header">
+    <h1 class="guide-tit1">삼성전자 글로벌 권리대응 사이트 UX개선</h1>
+    <nav class="guide-nav">
+      <div class="nav-depth1">
+        <a class="on" href="./index.html">Guide</a>
+        <a href="./filelist.html">HTML Filelist</a>
+      </div>
+      <div class="nav-depth2">
+        <a class="on" href="./index.html">General</a>
+        <a href="./guide/button-cta.html">Button(CTA)</a>
+        <a href="./guide/form.html">Form</a>
+        <a href="./guide/icons.html">Icons</a>
+        <a href="./guide/paragraph.html">Paragraph</a>
+        <a href="./guide/popup.html">Popup</a>
+        <a href="./guide/swiper.html">Swiper</a>
+        <a href="./guide/tab.html">Tab</a>
+      </div>
+    </nav>
+  </header>
+  <div class="guide-content">
+    <h2 class="guide-tit2">프로젝트 목적</h2>
+    <ul>
+      <li>삼성전자 글로벌 권리대응 사이트 UX개선</li>
+      <li>반응형 제작 및 고대비 기능 지원</li>
+      <li>다국어 지원을 위한 global template 형태로 제작</li>
+    </ul>
+
+    <h2 class="guide-tit2">프로젝트 환경</h2>
+    <table>
+      <tbody>
+        <tr>
+          <th scope="row">문서 및 버전</th>
+          <td>HTML5, CSS3</td>
+        </tr>
+        <tr>
+          <th scope="row">인코딩</th>
+          <td>utf-8</td>
+        </tr>
+        <tr>
+          <th scope="row">웹 유형</th>
+          <td>반응형 웹</td>
+        </tr>
+        <tr>
+          <th scope="row">브라우저 호환성</th>
+          <td>IE11 및 Edge, Chrome, Firefox, Safari 최신 버전</td>
+        </tr>
+        <tr>
+          <th scope="row">해상도 정책</th>
+          <td>Desktop UI: 768px ~<br>Mobile UI: ~ 767px<br>galaxy fold 펼쳤을 때(535px ~ > Desktop UI)</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2 class="guide-tit2">HTML 작성규칙</h2>
+    <ul>
+      <li>모든 html 코드는 소문자로 작성한다.</li>
+      <li>들여쓰기는 공백 2칸으로 사용한다.</li>
+      <li>가독성을 고려하여 빈 줄을 추가할 수 있다. 단 연속적으로 1줄을 초과하지 않는다.</li>
+      <li>attribute="value" 작성 시, 반드시 큰따옴표("")를 사용한다.<br>(예외로 사용자 정의 속성(data-)에 중복 옵션 설정을 위해 중괄호({})를 사용할 경우, 작은 따옴표('')를 사용할 수 있다.)</li>
+      <li>자동닫기 요소의 마지막 /는 생략(예. img, input, br 등)</li>
+      <li>페이지 이동을 위한 링크 버튼을 제외하고 모든 버튼은 기본적으로 button 태그 사용.<br>button을 a로 사용해야 할 경우를 고려하여, element를 변경해도 스타일은 유지할 수 있도록 마크업)</li>
+      <li>반응형으로 구현 및 웹표준, 웹접근성을 준수하여 마크업</li>
+    </ul>
+
+    <h2 class="guide-tit2">주석 표기</h2>
+    <h3 class="guide-tit3">영역주석</h3>
+<pre>
+&lt;!-- 영역명 --&gt;
+&lt;div&gt;
+  &lt;p&gt;시작과 끝이 있고, 마크업의 영역을 표시한다.&lt;/p&gt;
+&lt;/div&gt;
+&lt;!--// 영역명 --&gt;
+
+&lt;div class="area"&gt;
+  &lt;p&gt;class의 범위를 표기하는 주석, 영역이 끝나는 마지막 닫기 태그 옆에 표시한다.&lt;/p&gt;
+&lt;/div&gt;&lt;!--// .area --&gt;
+
+</pre>
+
+    <h3 class="guide-tit3">설명주석</h3>
+<pre>
+&lt;!-- 설명내용 --&gt;
+&lt;p&gt;시작과 끝이 없고, 설명할 내용을 주석으로 표기한다.&lt;/p&gt;
+</pre>
+
+    <h3 class="guide-tit3">조건주석</h3>
+<pre>
+&lt;!-- Case 로그인 --&gt;
+&lt;div&gt;
+  Case 로그인 마크업
+&lt;/div&gt;
+&lt;!--// Case 로그인 --&gt;
+
+&lt;!-- Case 로그아웃 --&gt;
+&lt;div&gt;
+  Case 로그아웃 마크업
+&lt;/div&gt;
+&lt;!--// Case 로그아웃 --&gt;
+</pre>
+
+    <h3 class="guide-tit3">기록주석</h3>
+<pre>
+&lt;div&gt;
+  인라인 주석인 경우 &lt;!-- 220501 이름 설명 수정/추가/삭제 --&gt;
+&lt;/div&gt;
+
+&lt;!-- 220501 이름 설명 수정/추가/삭제 --&gt;
+&lt;div&gt;
+  범위가 단순한 경우 닫기 생략
+&lt;/div&gt;
+
+&lt;!-- 220501 이름 설명 수정/추가/삭제 --&gt;
+&lt;div&gt;
+  범위가 넓은 경우 닫기 표기
+&lt;/div&gt;
+&lt;div&gt;
+  범위가 넓은 경우 닫기 표기
+&lt;/div&gt;
+&lt;!--// 220501 이름 설명 수정/추가/삭제 --&gt;
+</pre>
+
+    <h2 class="guide-tit2">다국어 언어 설정</h2>
+    <ul>
+      <li>open 대상 국가: 87개국</li>
+      <li>다국어 작업을 위해 언어별로 lang 선언하여 사용</li>
+      <li>lang 값이 변경되면 기본 폰트로 선언된 SamsungOne 폰트를 각 언어별 기본 폰트로 변경되도록 작업</li>
+      <li>rtl 언어 사용 국가의 경우, html에 dir="rtl"을 선언하여 해동 요소의 유무에 따라 스타일이 적용되도록 작업</li>
+    </ul>
+
+    <h2 class="guide-tit2">파일 및 폴더 규칙</h2>
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">분류 폴더</th>
+          <th scope="col">서브 폴더</th>
+          <th scope="col">파일 이름</th>
+          <th scope="col">파일 설명</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>HTM</td>
+          <td>HTM</td>
+          <td>HTM</td>
+          <td>HTM</td>
+        </tr>
+        <tr>
+          <td>HTM</td>
+          <td>HTM</td>
+          <td>HTM</td>
+          <td>HTM</td>
+        </tr>
+        <tr>
+          <td>HTM</td>
+          <td>HTM</td>
+          <td>HTM</td>
+          <td>HTM</td>
+        </tr>
+        <tr>
+          <td>HTM</td>
+          <td>HTM</td>
+          <td>HTM</td>
+          <td>HTM</td>
+        </tr>
+      </tbody>
+    </table>
+
+
+  </div>
+</section>
+<!-- guide js link -->
+<script src="./guide/guide.js"></script>
+</body>
+</html>

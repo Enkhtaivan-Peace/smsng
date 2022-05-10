@@ -1,0 +1,142 @@
+@import '../../common/_global';
+
+.headline-1 {
+  font-weight: bold;
+  font-size: 56px;
+  line-height: 1.2;
+  color: @color--black;
+}
+
+.headline-2 {
+  margin-bottom: 80px;
+  font-weight: bold;
+  font-size: 44px;
+  line-height: 1.2;
+  color: @color--black;
+}
+
+.headline-3 {
+  margin-bottom: 32px;
+  font-weight: bold;
+  font-size: 36px;
+  line-height: 1.2;
+  color: @color--black;
+}
+
+.headline-3 ~ .headline-3 {
+  margin-top: 120px;
+}
+
+.title-1 {
+  margin: 32px 0 24px;
+  font-weight: bold;
+  font-size: 28px;
+  color: @color--black;
+}
+
+.title-1 ~ .title-1 {
+  margin-top: 80px;
+}
+
+.title-2 {
+  margin: 24px 0 16px;
+  font-weight: bold;
+  font-size: 24px;
+  color: @color--black;
+}
+
+.title-2 ~ .title-2 {
+  margin-top: 40px;
+}
+
+.title-3 {
+  margin: 24px 0 16px;
+  font-weight: bold;
+  font-size: 20px;
+  color: @color--black;
+}
+
+.text {
+  font-size: 16px;
+}
+
+.text+.text {
+  margin-top: 16px;
+}
+
+@media @media-query--desktop {
+  .headline-1 {
+    .vw-convert-desktop(font-size, 56px);
+  }
+
+  .headline-2 {
+    .vw-convert-desktop(margin-bottom, 80px);
+    .vw-convert-desktop(font-size, 44px);
+  }
+
+  .headline-3 {
+    .vw-convert-desktop(margin-bottom, 32px);
+    .vw-convert-desktop(font-size, 36px);
+  }
+
+  .headline-3 ~ .headline-3 {
+    .vw-convert-desktop(margin-top, 120px);
+  }
+
+  .title-1 {
+    .vw-convert-desktop(margin-top, 60px);
+    .vw-convert-desktop(font-size, 36px);
+  }
+
+  .title-2 {
+    .vw-convert-desktop(margin, 32px 0 24px);
+    .vw-convert-desktop(font-size, 24px);
+  }
+
+  .title-2 + .title-2 {
+    .vw-convert-desktop(margin-top, 40px);
+  }
+
+  .title-3 {
+    .vw-convert-desktop(margin, 24px 0 16px);
+    .vw-convert-desktop(font-size, 20px);
+  }
+
+  .text {
+    .vw-convert-desktop(font-size, 16px);
+  }
+
+  .text+.text {
+    .vw-convert-desktop(font-size, 16px);
+  }
+}
+
+@media @media-query--mobile {
+  .headline-1 {
+    .vw-convert-mobile(font-size, 56px);
+  }
+
+  .headline-2 {
+    .vw-convert-mobile(margin-bottom, 80px);
+    .vw-convert-mobile(font-size, 44px);
+  }
+
+  .title-1 {
+    .vw-convert-mobile(margin-top, 60px);
+    .vw-convert-mobile(font-size, 36px);
+  }
+
+  .title-2 {
+    .vw-convert-mobile(margin, 32px 0 24px);
+    .vw-convert-mobile(font-size, 24px);
+  }
+
+  .title-2 + .title-2 {
+    .vw-convert-mobile(margin-top, 40px);
+  }
+
+  .title-3 {
+    .vw-convert-mobile(margin, 24px 0 16px);
+    .vw-convert-mobile(font-size, 20px);
+  }
+}

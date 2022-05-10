@@ -1,0 +1,186 @@
+<!doctype html>
+<!-- If lang starts with ar, he, ur, el, add attribute dir="rtl" -->
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/png" sizes="16x16" href="../images/favicon_16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../images/favicon_32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="../images/favicon_48.png">
+<title>Samsung Privacy</title>
+<!-- css link -->
+<link rel="stylesheet" href="../css/common.css">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<!-- (dev) 고대비 모드 버튼 클릭하면 body에 .high-contrast-mode 클래스 추가 -->
+<body>
+<header class="header">
+  <div class="header__inner">
+    <!-- (js) 768이상 해상도에서는 1depth 메뉴 hover, focus 인 경우, .gnb--desktop-open 클래스 추가 -->
+    <!-- (js) 768미만 해상도에서는 button.gnb__mobile-menu-btn 클릭 시, .gnb--mobile-open 클래스 추가 -->
+    <nav class="gnb">
+      <div class="gnb__dimmed"><!-- gnb dimmed area --></div>
+      <div class="gnb__inner">
+        <a class="gnb__logo" href="#">
+          <svg class="icon" focusable="false" aria-label="Samsung Privacy">
+            <use href="../images/sprite-svg.svg#logo"></use>
+          </svg>
+        </a>
+
+        <div class="gnb__mobile-menu">
+          <button class="gnb__mobile-menu-btn" aria-haspopup="true">
+            <svg class="icon" focusable="false" aria-label="전체메뉴 열기">
+              <use href="../images/sprite-svg.svg#hamburger"></use>
+            </svg>
+          </button>
+        </div>
+
+        <div class="gnb-menu">
+          <div class="gnb-1depth-wrap">
+            <ul class="gnb-1depth">
+              <!-- (js) 활성화 메뉴 추가 class: .is-active -->
+              <!-- (js) hover, focus 인 경우 .is-open 클래스 추가 -->
+              <li class="gnb-1depth__menu"><a href="#">프라이버시 사이트 소개</a>
+                <div class="gnb-2depth-wrap">
+                  <ul class="gnb-2depth">
+                    <!-- (js) 활성화 메뉴 추가 class: .is-active -->
+                    <li class="gnb-2depth__menu"><a href="#">개요</a>
+                      <div class="gnb-2depth__feature">
+                        <img src="https://via.placeholder.com/230x150" alt="">
+                        <p class="gnb-2depth__description">삼성 권리대응에 대한 설명과 기능을 확인해 보세요.</p>
+                      </div>
+                    </li>
+                    <li class="gnb-2depth__menu"><a href="#">글로벌 권리대응 사이트</a>
+                      <div class="gnb-2depth__feature">
+                        <img src="https://via.placeholder.com/230x150" alt="">
+                        <p class="gnb-2depth__description">일부 국가 지역의 개인정보 권리가 다를 수 있으니 확인해 주세요.</p>
+                        <p class="gnb-2depth__disclaimer">* 캘리포니아, EU(유럽), 브라질, 터키, 동남아</p>
+                      </div>
+                    </li>
+                  </ul>
+                </div>
+              </li>
+              <li class="gnb-1depth__menu"><a href="#">개인정보 처리 방침</a>
+                <div class="gnb-2depth-wrap">
+                  <ul class="gnb-2depth">
+                    <li class="gnb-2depth__menu"><a href="#">개인정보 보호 원칙</a>
+                      <div class="gnb-2depth__feature">
+                        <img src="https://via.placeholder.com/230x150" alt="">
+                        <p class="gnb-2depth__description">어떤 정보가 수집/이용되고 안전하게 보관되는지 확인해 보세요.</p>
+                      </div>
+                    </li>
+                    <li class="gnb-2depth__menu"><a href="#">개인정보 처리 절차</a>
+                      <div class="gnb-2depth__feature">
+                        <img src="https://via.placeholder.com/230x150" alt="">
+                        <p class="gnb-2depth__description">개인정보 처리에 대한 상세한 내용을 확인해 보세요.</p>
+                      </div>
+                    </li>
+                  </ul>
+                </div>
+              </li>
+              <li class="gnb-1depth__menu">
+                <!-- 로그인 전, 로그인 팝업 호출을 위해 aria-haspopup="true" title="open login layer popup" data-popup-id="lypop-login" role="button" 속성 추가 -->
+                <a href="#">내 정보 관리</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="gnb-utility">
+          <!-- (dev) before Login -->
+          <div class="before-login" style="display: no ne">
+            <button class="before-login__link" aria-haspopup="true" data-popup-id="lypop-login" title="layer popup open">
+              <svg class="icon" focusable="false" aria-label="Login">
+                <use href="../images/sprite-svg.svg#my"></use>
+              </svg>
+            </button>
+          </div>
+          <!-- (dev) after Login -->
+          <div class="after-login my-info" style="display: none">
+            <button class="my-info__btn" aria-label="로그인 사용자 이름">
+              <img src="../images/img-profile.png" alt="">
+            </button>
+            <div class="my-info__link-list" style="display: none">
+              <strong class="my-info__user-info">
+                <span>안녕하세요! 송oo 님</span>
+                <span>오늘도 안전하게 지켜 드릴게요!</span>
+              </strong>
+              <a class="my-info__link-account" href="#">test123@samsung.com</a>
+              <button class="my-info__btn-logout">로그아웃</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </div>
+</header>
+<section class="wrap">
+  contents 영역입니다.<br>
+  contents 영역입니다.<br>
+  contents 영역입니다.<br>
+  contents 영역입니다.<br>
+  contents 영역입니다.<br>
+  contents 영역입니다.<br>
+  contents 영역입니다.<br>
+  contents 영역입니다.<br>
+  contents 영역입니다.<br>
+  contents 영역입니다.<br>
+  contents 영역입니다.<br>
+  contents 영역입니다.<br>
+  contents 영역입니다.<br>
+  contents 영역입니다.<br>
+  contents 영역입니다.<br>
+  contents 영역입니다.<br>
+  contents 영역입니다.<br>
+  contents 영역입니다.<br>
+  contents 영역입니다.<br>
+  contents 영역입니다.<br>
+  contents 영역입니다.<br>
+  contents 영역입니다.<br>
+  contents 영역입니다.<br>
+  contents 영역입니다.<br>
+  contents 영역입니다.<br>
+  contents 영역입니다.<br>
+  contents 영역입니다.<br>
+  contents 영역입니다.<br>
+  contents 영역입니다.<br>
+  contents 영역입니다.<br>
+  contents 영역입니다.<br>
+  contents 영역입니다.<br>
+  contents 영역입니다.<br>
+  contents 영역입니다.<br>
+  contents 영역입니다.<br>
+  contents 영역입니다.
+</section><!--// .wrap -->
+<footer class="footer">
+  <div class="footer__inner">
+    <a class="footer__logo" href="#">
+      <svg class="icon" focusable="false" aria-label="Samsung Privacy">
+        <use href="../images/sprite-svg.svg#samsung-privacy"></use>
+      </svg>
+    </a>
+    <div class="footer__info">
+      <div class="footer__link-wrap">
+        <a class="footer__link" href="#">개인정보 처리방침</a>
+        <button class="footer__link" type="button" aria-haspopup="true" title="layer popup open" data-popup-id="lypop-select-language">KOREA / 한국어
+          <svg class="icon" focusable="false">
+            <use href="../images/sprite-svg.svg#next-bold"></use>
+          </svg>
+        </button>
+      </div>
+      <p class="footer__copyright">Copyright © Samsung Electronics Co, Ltd. All Rights Reserved</p>
+    </div>
+  </div>
+  <!-- [js] 스크롤 업 시 scroll 클래스 추가  -->
+  <button class="btn-top" type="button">
+    <svg class="icon" focusable="false" aria-label="페이지 상단으로 이동">
+      <use href="../images/sprite-svg.svg#up-highest-bold"></use>
+    </svg>
+  </button>
+</footer>
+
+<!-- js -->
+<script src="../js/commonJs.min.js"></script>
+
+</body>
+</html>

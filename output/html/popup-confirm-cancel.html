@@ -1,0 +1,116 @@
+<!doctype html>
+<!-- If lang starts with ar, he, ur, el, add attribute dir="rtl" -->
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/png" sizes="16x16" href="../images/favicon_16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../images/favicon_32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="../images/favicon_48.png">
+<title>내 정보관리 이용안내 | Samsung Privacy</title>
+<!-- css link -->
+<link rel="stylesheet" href="../css/common.css">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<section class="wrap">
+  <button class="cta cta--big cta--icon js-layer-open" data-popup-id="confirm-cancel">
+    알림 수신 취소
+    <svg class="icon icon--first" focusable="false">
+      <use href="../images/sprite-svg.svg#no-alarm"></use>
+    </svg>
+  </button>
+</section><!--// .wrap -->
+
+<!-- 알림 수신 취소 팝업 -->
+<div class="popup popup--layer" aria-modal="true" role="dialog" aria-hidden="true" aria-labelledby="confirm-cancel-title" id="confirm-cancel">
+  <div class="popup__inner popup__inner--full">
+    <h2 class="popup__title" id="confirm-cancel-title">신청 확인</h2>
+    <div class="popup__contents popup__contents--full">
+      <!-- scroll-area의 max-height 값은 디자인에 따라 css로 적용 -->
+      <div class="scroll-area">
+        <div class="app-myinfo-banner">
+          <strong>알림 수신 취소 후 맞춤 혜택 관련 이메일과 알림을
+            받을 수 없으니, 다시 한번 신중히 생각해 주세요.</strong>
+        </div>
+        <div class="app-myinfo">
+          <h3 class="app-myinfo__title">선택한 서비스 및 앱의 <strong>알림 수신을 취소</strong> 할까요?</h3>
+          <div class="app-myinfo__inner scroll-x">
+            <ul class="app-myinfo__list">
+              <li class="app-myinfo__item">
+                <div class="app-myinfo__app">
+                  <i class="icon-svc icon-svc-global-goals"></i>
+                  <strong class="app-myinfo__name">Llamadas/mensajes en otros disp</strong>
+                </div>
+              </li>
+              <li class="app-myinfo__item">
+                <div class="app-myinfo__app">
+                  <i class="icon-svc icon-svc-health"></i>
+                  <strong class="app-myinfo__name">Samsung Health</strong>
+                </div>
+              </li>
+              <li class="app-myinfo__item">
+                <div class="app-myinfo__app">
+                  <i class="icon-svc icon-svc-account"></i>
+                  <strong class="app-myinfo__name">Samsung Account</strong>
+                </div>
+              </li>
+              <li class="app-myinfo__item">
+                <div class="app-myinfo__app">
+                  <i class="icon-svc icon-svc-galaxy-store"></i>
+                  <strong class="app-myinfo__name">Galaxy Store</strong>
+                </div>
+              </li>
+              <li class="app-myinfo__item">
+                <div class="app-myinfo__app">
+                  <i class="icon-svc icon-svc-pen"></i>
+                  <strong class="app-myinfo__name">PENUP</strong>
+                </div>
+              </li>
+              <li class="app-myinfo__item">
+                <div class="app-myinfo__app">
+                  <i class="icon-svc icon-svc-game-launcher"></i>
+                  <strong class="app-myinfo__name">Game Launcher</strong>
+                </div>
+              </li>
+            </ul>
+          </div>
+          <div class="app-myinfo__email-wrap">
+            <p class="app-myinfo__email-text">진행 상태를 안내 받을 이메일 계정을 확인해 주세요.</p>
+            <strong class="app-myinfo__email">sjw442@samsung.com</strong>
+          </div>
+        </div>
+        <div class="information">
+          <strong class="information__title">
+            <svg class="icon" focusable="false">
+              <use href="../images/sprite-svg.svg#information"></use>
+            </svg>꼭 확인해 주세요!
+          </strong>
+          <ul class="information__list">
+            <li class="information__item">신청 접수 후 이메일 계정으로 진행 상태를 알려 드릴게요.</li>
+            <li class="information__item">개인정보 신청 처리는 접수중 &gt; 처리중 &gt; 완료 순으로 진행 되며, 완료까지 약1~15일이 소요될 수 있어요.</li>
+            <li class="information__item">파일 다운로드 시 이메일 계정으로 파일 암호가 발송되니 꼭 확인해 주세요.</li>
+            <li class="information__item">파일 다운로드 기한은 신청일 기준 1달(30일) 후 만료되며 추가로 필요할 경우 개인정보 다운로드를  다시 신청해주세요.</li>
+          </ul>
+        </div>
+      </div><!--// .scroll-area -->
+    </div>
+    <div class="popup__cta-wrap">
+      <button class="cta cta--outlined">취소</button>
+      <button class="cta cta--filled">확인</button>
+    </div>
+    <button class="popup-close">
+      <svg class="icon" focusable="false" aria-label="Close Popup">
+        <use href="../images/sprite-svg.svg#cancel"></use>
+      </svg>
+    </button>
+  </div>
+  <div class="popup__dimmed"><!-- popup dimmed --></div>
+</div>
+<!--// 알림 수신 취소 팝업 -->
+
+<!-- js -->
+<script src="../js/commonJs.min.js"></script>
+</body>
+</html>

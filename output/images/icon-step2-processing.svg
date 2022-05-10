@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96">
+  <g id="icon_96" transform="translate(0.017 0.004)">
+    <rect id="_96" data-name="96" width="95.987" height="96" transform="translate(-0.004 -0.004)" fill="red" opacity="0"/>
+    <g id="내정보관리하기_아이콘" data-name="내정보관리하기 아이콘" transform="translate(-0.017 -0.001)">
+      <path id="패스_1202" data-name="패스 1202" d="M87.051,20.076V81.234c0,4.6-3.734,8.988-8.318,8.988L43,90.261l-.339-1.651-24.452-75.9a8.079,8.079,0,0,1,3.813-.939l56.689-.039a8.373,8.373,0,0,1,8.336,8.348" transform="translate(8.787 5.736)" fill="#ebeff5"/>
+      <g id="그룹_1262" data-name="그룹 1262" transform="translate(54 44.464)">
+        <rect id="사각형_15947" data-name="사각형 15947" width="32" height="4" rx="2" fill="#c8d0dc"/>
+        <rect id="사각형_15948" data-name="사각형 15948" width="32" height="4" rx="2" transform="translate(0 10)" fill="#c8d0dc"/>
+        <rect id="사각형_15949" data-name="사각형 15949" width="14" height="4" rx="2" transform="translate(18 20)" fill="#c8d0dc"/>
+      </g>
+      <path id="패스_1203" data-name="패스 1203" d="M53.222,56.626,38.236,75.173,27.9,42.453Z" transform="translate(13.691 20.824)" fill="#c8d0dc"/>
+      <path id="패스_1204" data-name="패스 1204" d="M66.628,77.45a7.981,7.981,0,0,1-2.507.392l-56.079.085A8.364,8.364,0,0,1-.294,69.579V8.421A8.361,8.361,0,0,1,8.042.085L41.678,0Z" transform="translate(0.294)" fill="#eff3f9"/>
+      <path id="패스_1205" data-name="패스 1205" d="M25.673,24.921A5.975,5.975,0,1,1,19.7,18.947a5.974,5.974,0,0,1,5.974,5.974" transform="translate(9.725 9.294)" fill="#6587c9"/>
+      <path id="패스_1206" data-name="패스 1206" d="M34.1,40.655H9.471a12.315,12.315,0,1,1,24.629,0" transform="translate(7.64 13.896)" fill="#6587c9"/>
+    </g>
+  </g>
+</svg>

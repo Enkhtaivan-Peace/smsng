@@ -1,0 +1,111 @@
+<!doctype html>
+<!-- If lang starts with ar, he, ur, el, add attribute dir="rtl" -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/png" sizes="16x16" href="../images/favicon_16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../images/favicon_32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="../images/favicon_48.png">
+<title>Samsung Privacy</title>
+<!-- css link -->
+<link rel="stylesheet" href="../css/common.css">
+<link rel="stylesheet" href="../css/style.css">
+<!-- guide css link -->
+<link rel="stylesheet" href="./guide.css">
+</head>
+<section class="guide">
+<h1 class="guide-tit1">Swiper</h1>
+<strong class="guide-tit3">[html]</strong>
+<ul class="guide-txt-list">
+  <li>.swiper &gt; .swiper-container &gt; .swiper-wrapper &gt; .swiper-silde 구조를 지켜야 swiper 플러그인 적용됨</li>
+  <li>swiper-pagination, swiper-autoplay 의 위치는 디자인에 따라서 변경해도 무방</li>
+</ul>
+
+<h2 class="guide-tit2">autoplay</h2>
+<div class="swiper" data-options='{
+  "loop": false,
+  "autoplay": "2000",
+  "pagination" : "bullet"
+ }' id="swiper1">
+  <div class="swiper-container">
+    <div class="swiper-wrapper">
+      <!-- Slides -->
+      <div class="swiper-slide"><img src="http://via.placeholder.com/1392x136/F5E05B/2B2B2B?text=Slide1"></div>
+      <div class="swiper-slide"><img src="http://via.placeholder.com/1392x136/C6A3C5/2B2B2B?text=Slide2"></div>
+      <div class="swiper-slide"><img src="http://via.placeholder.com/1392x136/75AE87/2B2B2B?text=Slide3"></div>
+    </div>
+  </div>
+  <div class="swiper-btn-wrap">
+    <div class="swiper-pagination"></div>
+    <div class="swiper-autoplay">
+      <button type="button" class="swiper-button-autoplay--pause on"><span class="hidden">정지</span>
+        <svg class="icon" focusable="false">
+          <use href="../images/sprite-svg.svg#swiper-pause"></use>
+        </svg>
+      </button>
+      <button type="button" class="swiper-button-autoplay--play"><span class="hidden">재생</span>
+        <svg class="icon" focusable="false">
+          <use href="../images/sprite-svg.svg#swiper-play"></use>
+        </svg>
+      </button>
+    </div>
+  </div>
+</div>
+
+<h2 class="guide-tit2">arrow</h2>
+<div class="swiper swiper--width-auto" data-options='{
+  "slidesPerView": "auto",
+  "loop": false,
+  "autoplay": "0"
+}' id="swiper2">
+  <button type="button" class="swiper-button-prev">
+    <svg class="icon" focusable="false" aria-label="이전">
+      <use href="../images/sprite-svg.svg#swiper-arrow"></use>
+    </svg>
+  </button>
+  <div class="swiper-container">
+    <div class="swiper-wrapper">
+      <!-- Slides -->
+      <div class="swiper-slide"><img src="http://via.placeholder.com/408x136/F5E05B/2B2B2B?text=Slide1"></div>
+      <div class="swiper-slide"><img src="http://via.placeholder.com/408x136/C6A3C5/2B2B2B?text=Slide2"></div>
+      <div class="swiper-slide"><img src="http://via.placeholder.com/408x136/75AE87/2B2B2B?text=Slide3"></div>
+      <div class="swiper-slide"><img src="http://via.placeholder.com/408x136/F5E05B/2B2B2B?text=Slide1"></div>
+      <div class="swiper-slide"><img src="http://via.placeholder.com/408x136/C6A3C5/2B2B2B?text=Slide2"></div>
+      <div class="swiper-slide"><img src="http://via.placeholder.com/408x136/75AE87/2B2B2B?text=Slide3"></div>
+      <div class="swiper-slide"><img src="http://via.placeholder.com/408x136/F5E05B/2B2B2B?text=Slide1"></div>
+      <div class="swiper-slide"><img src="http://via.placeholder.com/408x136/C6A3C5/2B2B2B?text=Slide2"></div>
+      <div class="swiper-slide"><img src="http://via.placeholder.com/408x136/75AE87/2B2B2B?text=Slide3"></div>
+    </div>
+  </div>
+  <button type="button" class="swiper-button-next">
+    <svg class="icon" focusable="false" aria-label="다음">
+      <use href="../images/sprite-svg.svg#swiper-arrow"></use>
+    </svg>
+  </button>
+  <div class="swiper-pagination"></div>
+</div>
+
+<h2 class="guide-tit2">mode mobile</h2>
+<div class="swiper swiper--mobile" data-options='{
+  "loop": false,
+  "autoplay": "0",
+  "pagination" : "bullet",
+  "mode": "mo"
+ }' id="swiper3">
+  <div class="swiper-container">
+    <div class="swiper-wrapper">
+      <!-- Slides -->
+      <div class="swiper-slide"><img src="http://via.placeholder.com/1392x136/F5E05B/2B2B2B?text=Slide1"></div>
+      <div class="swiper-slide"><img src="http://via.placeholder.com/1392x136/C6A3C5/2B2B2B?text=Slide2"></div>
+      <div class="swiper-slide"><img src="http://via.placeholder.com/1392x136/75AE87/2B2B2B?text=Slide3"></div>
+    </div>
+  </div>
+  <div class="swiper-pagination"></div>
+</div>
+</section>
+
+<!-- js -->
+<script src="../js/commonJs.min.js"></script>
+</body>
+</html>
